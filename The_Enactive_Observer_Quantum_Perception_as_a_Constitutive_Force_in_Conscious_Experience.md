@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-08
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398392
 **Subject:** Consciousness Studies
@@ -189,4 +189,4 @@ The mastery of perception is the mastery of consciousness itself. It recognizes 
 
 ***
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Enactive Observer: Quantum Perception as a Constitutive Force in Conscious Experience*. TUOS Press. [https://doi.org/10.5281/zenodo.18398392](https://doi.org/10.5281/zenodo.18398392). ORCID: 0009-0008-2558-4897.
+Dion Fryson, Ph.D. (2024). *The Enactive Observer: Quantum Perception as a Constitutive Force in Conscious Experience*. TUOS Press. [https://doi.org/10.5281/zenodo.18398392](https://doi.org/10.5281/zenodo.18398392). ORCID: 0009-0008-2558-4897.
